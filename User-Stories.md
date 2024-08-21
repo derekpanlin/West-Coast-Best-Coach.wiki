@@ -6,6 +6,7 @@
 * As a user, I want to log in and out so that I can securely access and manage my account.
 * As a user, I want to update my profile information so that my account reflects my current details.
 * As a user, I want to delete my account so that I can permanently remove my data from the platform.
+* As a user, I should be able to sign up to be a coach too
 
 ## Coaches:
 
