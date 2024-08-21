@@ -13,6 +13,8 @@
 
 ## [Redux Store](https://github.com/derekpanlin/West-Coast-Best-Coach/wiki/Redux-store)
 
+## [Wireframe](https://github.com/derekpanlin/West-Coast-Best-Coach/wiki/Wireframe)
+
 
 
 
