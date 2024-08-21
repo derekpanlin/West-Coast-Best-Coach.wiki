@@ -17,13 +17,18 @@
 ## Bookings
 * Users should be able to view all of their upcoming and past bookings with coaches
 * Users should be able to create a new booking with a coach for a specific date and time
-* Users shouuld be able to update the date and time of their bookings
+* Users should be able to update the date and time of their bookings
 * Users should be able to cancel their bookings
 
-## Availability
+### Availability
 * Users (if signed up as a coach) should be able to set, update, and manage their availability
 * Users should not be able to have booking conflicts if the coach doesn't have availability
 * Users should be able to view other coaches' availabilities when booking
+
+### Recurrence
+* Users should be able to set recurring days and times with a coach (daily, weekly, monthly)
+
+
 
 # BONUS Full CRUD
 
