@@ -3,7 +3,7 @@
 
 ## [Features List](https://github.com/derekpanlin/West-Coast-Best-Coach/wiki/Features-List)
 
-[Database Schema](https://github.com/derekpanlin/West-Coast-Best-Coach/wiki/Database-Schema)
+## [Database Schema](https://github.com/derekpanlin/West-Coast-Best-Coach/wiki/Database-Schema)
 
 ## [API Routes](https://github.com/derekpanlin/West-Coast-Best-Coach/wiki/API-Routes)
 
