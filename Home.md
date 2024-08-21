@@ -3,6 +3,8 @@
 
 ## [Features List](https://github.com/derekpanlin/West-Coast-Best-Coach/wiki/Features-List)
 
+## [User Stories](https://github.com/derekpanlin/West-Coast-Best-Coach/wiki/User-Stories)
+
 ## [Database Schema](https://github.com/derekpanlin/West-Coast-Best-Coach/wiki/Database-Schema)
 
 ## [API Routes](https://github.com/derekpanlin/West-Coast-Best-Coach/wiki/API-Routes)
@@ -11,7 +13,7 @@
 
 ## [Redux Store](https://github.com/derekpanlin/West-Coast-Best-Coach/wiki/Redux-store)
 
-## [User Stories](https://github.com/derekpanlin/West-Coast-Best-Coach/wiki/User-Stories)
+
 
 
 
