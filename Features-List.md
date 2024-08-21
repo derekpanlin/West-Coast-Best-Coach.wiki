@@ -20,12 +20,12 @@
 * Users shouuld be able to update the date and time of their bookings
 * Users should be able to cancel their bookings
 
-# BONUS Full CRUD
-
 ## Availability
 * Users (if signed up as a coach) should be able to set, update, and manage their availability
 * Users should not be able to have booking conflicts if the coach doesn't have availability
 * Users should be able to view other coaches' availabilities when booking
+
+# BONUS Full CRUD
 
 ## Reviews
 * Users should be able to view all reviews for a coach on the profile 
