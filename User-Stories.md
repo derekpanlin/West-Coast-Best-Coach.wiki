@@ -23,12 +23,15 @@
 * As a user, I want to update the date and time of my bookings so that I can adjust my schedule if needed.
 * As a user, I want to cancel my bookings so that I can free up my time if plans change.
 
-
-## Availability:
+### Availability:
 
 * As a coach, I want to set, update, and manage my availability so that users can only book me when I’m available.
 * As a user, I want to avoid booking conflicts by ensuring that I can only book a coach when they have availability.
 * As a user, I want to view a coach’s availability when booking so that I can choose a suitable time slot.
+
+### Recurrence
+
+* As a user, I want to set recurring lessons with a coach on a daily, weekly, or monthly basis for a specific time
 
 # BONUS Full CRUD
 
