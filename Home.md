@@ -5,3 +5,13 @@
 
 ## [Database Schema](https://github.com/derekpanlin/West-Coast-Best-Coach/wiki/DB-Schema)
 
+## [Features List](https://github.com/derekpanlin/West-Coast-Best-Coach/wiki/Features-List)
+
+## [Front End Routes](https://github.com/derekpanlin/West-Coast-Best-Coach/wiki/Front-End-Routes)
+
+## [Redux Store](https://github.com/derekpanlin/West-Coast-Best-Coach/wiki/Redux-store)
+
+
+
+
+
