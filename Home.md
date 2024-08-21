@@ -1,11 +1,11 @@
 
 # Welcome to the West Coast Best Coach ‐ the easiest way to find and book a coach in California!
 
-## [API Routes](https://github.com/derekpanlin/West-Coast-Best-Coach/wiki/API-Routes)
+## [Features List](https://github.com/derekpanlin/West-Coast-Best-Coach/wiki/Features-List)
 
 ## [Database Schema](https://github.com/derekpanlin/West-Coast-Best-Coach/wiki/DB-Schema)
 
-## [Features List](https://github.com/derekpanlin/West-Coast-Best-Coach/wiki/Features-List)
+## [API Routes](https://github.com/derekpanlin/West-Coast-Best-Coach/wiki/API-Routes)
 
 ## [Front End Routes](https://github.com/derekpanlin/West-Coast-Best-Coach/wiki/Front-End-Routes)
 
