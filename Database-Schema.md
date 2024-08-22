@@ -1,5 +1,4 @@
-
-![West Coach Best Coach](https://github.com/user-attachments/assets/5d43d59a-0de3-4c62-8b4a-30115fcb3c34)
+![West Coach Best Coach](https://github.com/user-attachments/assets/dd8271ad-0934-4d29-a8fc-75341bfd3837)
 
 # Tables
 
