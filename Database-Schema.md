@@ -18,7 +18,8 @@
 | Column    | Data Type      | Constraints              |
 |-----------|----------------|--------------------------|
 | id        | int            | PRIMARY KEY, AUTO_INCREMENT |
-| bio       | text           |                          |
+| bio       | text           | NOT NULL                 |
+| rate      | decimal(10, 2) | NOT NULL
 | location  | varchar(200)   | NOT NULL                 |
 | image_url | varchar(200)   |                          |
 | created_at| timestamp      | DEFAULT `now()`          |
