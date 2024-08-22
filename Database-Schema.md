@@ -1,1 +1,1 @@
-![West Coach Best Coach (1)](https://github.com/user-attachments/assets/d8556bae-27de-48a3-832a-476ab7efb8eb)
+![West Coach Best Coach](https://github.com/user-attachments/assets/410009af-dfb9-4e8e-8c9e-24af56b4dfa5)
