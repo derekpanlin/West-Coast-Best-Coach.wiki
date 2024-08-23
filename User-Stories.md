@@ -10,7 +10,7 @@
 ## Coaches:
 
 * As a user, I want to view a list of coaches filtered by city and availability so that I can find a coach near me that meets my needs.
-* As a user, I want to view detailed profiles of each coach, including their bio, location, and image, so that I can make choose the right coach.
+* As a user, I want to view detailed profiles of each coach, including their bio, location, years of experience and image, so that I can make choose the right coach.
 
 ### Availability:
 
