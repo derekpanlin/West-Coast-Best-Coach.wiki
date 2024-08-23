@@ -49,7 +49,6 @@
 | id            | int            | PRIMARY KEY, AUTO_INCREMENT      |
 | coach_id      | int            | NOT NULL, FOREIGN KEY REFERENCES coaches(id) |
 | day_of_week   | varchar(50)    | NOT NULL                         |
-| time_of_day   | varchar(50)    | NOT NULL                         |
 | start_time    | time           | NOT NULL                         |
 | end_time      | time           | NOT NULL                         |
 
