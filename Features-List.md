@@ -3,8 +3,6 @@
 ## Users (Log In/Sign Up):
 * Users should be able to sign up for a new account
 * Users should be able to log in and out
-* Users should be able to delete their account
-
 
 ## Coaches
 * Users should be able to view a list of coaches filtered by city and availability
