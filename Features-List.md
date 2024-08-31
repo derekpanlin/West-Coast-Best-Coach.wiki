@@ -3,7 +3,6 @@
 ## Users (Log In/Sign Up):
 * Users should be able to sign up for a new account
 * Users should be able to log in and out
-* Users should be able to update their profile information
 * Users should be able to delete their account
 
 
